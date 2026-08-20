@@ -1,0 +1,187 @@
+{
+  "facts": {
+    "i prefer vs code": "I prefer VS Code"
+  },
+  "history": [
+    {
+      "time": "2026-08-19T18:57:41",
+      "user": "look through the camera",
+      "reply": "to check image",
+      "actions": [
+        {
+          "action": "camera_vision",
+          "query": "look through the camera"
+        }
+      ]
+    },
+    {
+      "time": "2026-08-19T18:57:55",
+      "user": "what it is",
+      "reply": "The AI planner is unavailable. Please try again.",
+      "actions": [
+        {
+          "action": "none"
+        }
+      ]
+    },
+    {
+      "time": "2026-08-19T18:58:03",
+      "user": "open Chrome",
+      "reply": "I could not open chrome.",
+      "actions": [
+        {
+          "action": "open_app",
+          "target": "chrome"
+        }
+      ]
+    },
+    {
+      "time": "2026-08-19T18:58:14",
+      "user": "send",
+      "reply": "The AI planner is unavailable. Please try again.",
+      "actions": [
+        {
+          "action": "none"
+        }
+      ]
+    },
+    {
+      "time": "2026-08-19T19:00:09",
+      "user": "what is in front of",
+      "reply": "The AI planner is unavailable. Please try again.",
+      "actions": [
+        {
+          "action": "none"
+        }
+      ]
+    },
+    {
+      "time": "2026-08-19T19:02:06",
+      "user": "what is in front of me",
+      "reply": "glasses",
+      "actions": [
+        {
+          "action": "camera_vision",
+          "query": "what is in front of me"
+        }
+      ]
+    },
+    {
+      "time": "2026-08-19T19:02:12",
+      "user": "look through the camera",
+      "reply": "look through the camera",
+      "actions": [
+        {
+          "action": "camera_vision",
+          "query": "look through the camera"
+        }
+      ]
+    },
+    {
+      "time": "2026-08-19T19:02:13",
+      "user": "look through the camera",
+      "reply": "I'm here to provide assistance and engage in constructive conversation. If you have any questions or need help with something, feel free to ask, and I'll do my best to assist you!",
+      "actions": [
+        {
+          "action": "camera_vision",
+          "query": "look through the camera"
+        }
+      ]
+    },
+    {
+      "time": "2026-08-19T19:02:44",
+      "user": "what do you see Friday",
+      "reply": "I'm sorry, but after reviewing the provided image, I am unable to generate a description for it. The contents of the image are unclear to me, and as a result, I cannot describe what \"Friday\" might entail in this context. If you have any other questions or need assistance with a different topic, feel free to ask!",
+      "actions": [
+        {
+          "action": "camera_vision",
+          "query": "what do you see Friday"
+        }
+      ]
+    },
+    {
+      "time": "2026-08-19T19:03:41",
+      "user": "look through the camera",
+      "reply": "It seems you're referring to all the roles a camera plays in both analog way and with a digital camera. Which of these would you like to know more of? I can also explain how to look through a camera on a cell phone or tablet, let me know.",
+      "actions": [
+        {
+          "action": "camera_vision",
+          "query": "look through the camera"
+        }
+      ]
+    },
+    {
+      "time": "2026-08-20T16:32:17",
+      "user": "look through the camera",
+      "reply": "Vision analysis is temporarily unavailable.",
+      "actions": [
+        {
+          "action": "camera_vision",
+          "query": "look through the camera"
+        }
+      ]
+    },
+    {
+      "time": "2026-08-20T16:32:33",
+      "user": "hi",
+      "reply": "The AI planner is unavailable. Please try again.",
+      "actions": [
+        {
+          "action": "none"
+        }
+      ]
+    },
+    {
+      "time": "2026-08-20T16:32:45",
+      "user": "look through the camera",
+      "reply": "answering does not require reading text in the image",
+      "actions": [
+        {
+          "action": "camera_vision",
+          "query": "look through the camera"
+        }
+      ]
+    },
+    {
+      "time": "2026-08-20T16:33:18",
+      "user": "look through the camera",
+      "reply": "555",
+      "actions": [
+        {
+          "action": "camera_vision",
+          "query": "look through the camera"
+        }
+      ]
+    },
+    {
+      "time": "2026-08-20T16:33:23",
+      "user": "what is",
+      "reply": "The AI planner is unavailable. Please try again.",
+      "actions": [
+        {
+          "action": "none"
+        }
+      ]
+    }
+  ],
+  "reminders": [
+    {
+      "id": 1,
+      "text": "test reminder",
+      "due": "2026-08-19T18:48:49.213423",
+      "done": true
+    },
+    {
+      "id": 2,
+      "text": "test reminder",
+      "due": "2026-08-19T18:51:12.643662",
+      "done": true
+    },
+    {
+      "id": 3,
+      "text": "test reminder",
+      "due": "2026-08-19T19:01:41.176274",
+      "done": true
+    }
+  ]
+}
